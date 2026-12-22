@@ -1,3 +1,5 @@
+**Production note: Valida is unmaintained and has known unpatched cryptographic vulnerabilities. Please do not use Valida in its current form in any production use case without additional diligence.**
+
 # Valida
 
 Valida is a STARK-based virtual machine aiming to improve upon the state of the art in the following categories:
